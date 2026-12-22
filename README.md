@@ -1,26 +1,26 @@
-[![arckhe-loop-agentes-v2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-loop-agentes-v2/)
-
 # arckhe-loop-agentes-v2 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-loop-agentes-v2](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-loop-agentes-v2/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-loop-agentes-v2/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-loop-agentes-v2/](https://linnoff88-dev.github.io/arckhe-loop-agentes-v2/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `assets`
+- `curso`
+- `en`
+- `es`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N6)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-loop-agentes-v2/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-loop-agentes-v2)
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-loop-agentes-v2](https://github.com/linnoff88-dev/arckhe-loop-agentes-v2)
+ARCKHÉ AI · [arckhe-loop-agentes-v2](https://github.com/linnoff88-dev/arckhe-loop-agentes-v2)
